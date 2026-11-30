@@ -25,6 +25,7 @@ plugins:
     - analytics
     - math
     - search
+    - video
   settings:
     analytics:
       provider: baidu
