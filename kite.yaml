@@ -1,7 +1,7 @@
 site:
   title: CYQing
   author: Euchien
-  baseURL: https://amazon2025.github.io/Euchien_blog/
+  baseURL: https://euchien.github.io/CYQing/
   language: zh-CN
   description: CYQ的博客
   timezone: Asia/Shanghai
