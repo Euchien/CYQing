@@ -1,7 +1,7 @@
 site:
   title: CYQing
   author: Euchien
-  baseURL: https://CYQing
+  baseURL: https://Euchien.CYQing
   language: zh-CN
   description: CYQ的博客
   timezone: Asia/Shanghai
