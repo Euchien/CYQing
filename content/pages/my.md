@@ -4,7 +4,6 @@ title: MYTODOList v0.1.0
 slug: mytodolist-v
 status: published
 created_at: 2026-12-16T17:19:00Z
-layout: links
 published_at: 2026-12-16T17:22:15Z
 menu_weight: 1
 ---
