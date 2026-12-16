@@ -28,7 +28,7 @@ menu_weight: 1
 
 ## 直接下载使用（Windows x64 绿色版）
 
-1. 打开本仓库的 [Releases](https://github.com/Euchien/MYTODOList/releases) 页面，下载最新 Windows 便携包（例如 `MYTODOList-v1.0.0-win64-portable.zip`）。
+1. 直接下载 Windows 便携包：[MYTODOList-v0.1.0-win64-portable.zip](../uploads/MYTODOList-v0.1.0-win64-portable.zip)（约 38 MB；也可以到 [Releases](https://github.com/Euchien/MYTODOList/releases) 页面下载）。
 2. 解压到任意**有写入权限**的目录（例如 `D:\Apps\MYTODOList`），双击 `appMYTODOList.exe` 即可运行。
 3. 程序为绿色便携模式：数据保存在 exe 同目录的 `todo.db`、`settings.ini`、`todo.log` 中（解压目录里的 `portable.flag` 用于启用该模式）；不写注册表，不需要管理员权限。
 
