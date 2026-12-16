@@ -8,7 +8,7 @@ published_at: 2026-12-16T17:22:15Z
 menu_weight: 1
 ---
 
-# MYTODOList
+# MYTODOList README
 
 一个用 **Qt 6 / QML** 写的 Windows 桌面待办小组件：无边框、Win11 Fluent 风格、常驻桌面，支持 SQLite 存储、自然语言截止/提醒、日历选择、自动/手动排序、系统托盘、到点提醒强制置顶、桌面透明模式与窗口缩放自适应。
 
