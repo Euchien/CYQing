@@ -12,7 +12,7 @@ menu_weight: 1
 
 一个用 **Qt 6 / QML** 写的 Windows 桌面待办小组件：无边框、Win11 Fluent 风格、常驻桌面，支持 SQLite 存储、自然语言截止/提醒、日历选择、自动/手动排序、系统托盘、到点提醒强制置顶、桌面透明模式与窗口缩放自适应。
 
-![主界面](docs/screenshot.png)
+![主界面](../uploads/screenshot.png)
 
 ## 功能
 
@@ -24,11 +24,11 @@ menu_weight: 1
 - **窗口形态**：标题栏可切换 **置顶**（保持在其他窗口之上）/ **桌面**（贴桌面 + 透明透出背景）/ **固定**（禁止鼠标移动和缩放）；窗口位置、大小、模式自动保存。
 - **桌面透明模式**：不使用 Windows 不透明 Acrylic 材质，而是每像素 alpha 直接透出桌面；文字加粗 + 描边以保证叠在桌面图片/文字上仍清晰。
 - **响应式缩放**：窗口拖动改变大小时，字号、行高、输入框、弹窗按比例缩放；待办列表与输入区水平居中，列表从第一条开始显示。
-- **可扩展**：`src/api/TodoExtension.h` 插件接口 + `src/api/TodoTypes.h`；另附 [ARCHITECTURE.md](ARCHITECTURE.md)、[EXTENSIONS.md](EXTENSIONS.md) 与示例插件 `examples/extension-example/`。
+- **可扩展**：`src/api/TodoExtension.h` 插件接口 + `src/api/TodoTypes.h`；另附 [ARCHITECTURE.md](https://github.com/Euchien/MYTODOList/blob/main/ARCHITECTURE.md)、[EXTENSIONS.md](https://github.com/Euchien/MYTODOList/blob/main/EXTENSIONS.md) 与示例插件 `examples/extension-example/`。
 
 ## 直接下载使用（Windows x64 绿色版）
 
-1. 打开本仓库的 [Releases](../../releases) 页面，下载最新 Windows 便携包（例如 `MYTODOList-v1.0.0-win64-portable.zip`）。
+1. 打开本仓库的 [Releases](https://github.com/Euchien/MYTODOList/releases) 页面，下载最新 Windows 便携包（例如 `MYTODOList-v1.0.0-win64-portable.zip`）。
 2. 解压到任意**有写入权限**的目录（例如 `D:\Apps\MYTODOList`），双击 `appMYTODOList.exe` 即可运行。
 3. 程序为绿色便携模式：数据保存在 exe 同目录的 `todo.db`、`settings.ini`、`todo.log` 中（解压目录里的 `portable.flag` 用于启用该模式）；不写注册表，不需要管理员权限。
 
@@ -81,8 +81,8 @@ docs/           README 截图
 
 ## 第三方组件与许可
 
-- 本项目源码采用 **PolyForm Noncommercial License 1.0.0**（仅限非商业用途，禁止商业使用），见 [LICENSE](LICENSE)。商业使用需另行取得作者书面许可。
-- 分发包内包含 Qt 6 动态链接库与相关插件，Qt 版权归 The Qt Company Ltd. 及其贡献者所有，按 **LGPL v3**（或 GPL v3，取决于具体模块）授权。Qt 许可说明：https://www.qt.io/licensing/ ；LGPL v3：https://www.gnu.org/licenses/lgpl-3.0.html 。本程序动态链接 Qt，未修改 Qt 代码；如需替换 Qt DLL，直接覆盖包内同名 DLL 即可（允许重新链接）。详见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
+- 本项目源码采用 **PolyForm Noncommercial License 1.0.0**（仅限非商业用途，禁止商业使用），见 [LICENSE](https://github.com/Euchien/MYTODOList/blob/main/LICENSE)。商业使用需另行取得作者书面许可。
+- 分发包内包含 Qt 6 动态链接库与相关插件，Qt 版权归 The Qt Company Ltd. 及其贡献者所有，按 **LGPL v3**（或 GPL v3，取决于具体模块）授权。Qt 许可说明：https://www.qt.io/licensing/ ；LGPL v3：https://www.gnu.org/licenses/lgpl-3.0.html 。本程序动态链接 Qt，未修改 Qt 代码；如需替换 Qt DLL，直接覆盖包内同名 DLL 即可（允许重新链接）。详见 [THIRD-PARTY-NOTICES.md](https://github.com/Euchien/MYTODOList/blob/main/THIRD-PARTY-NOTICES.md)。
 
 ## 已知限制
 

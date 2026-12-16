@@ -34,3 +34,12 @@ plugins:
 theme:
   settings:
     accent: '#a3473b'
+
+menus:
+  main:
+    - name: 首页
+      url: /
+    - name: 归档
+      url: /posts/
+    - name: MYTODOList
+      url: /mytodolist-v0.1.0/
