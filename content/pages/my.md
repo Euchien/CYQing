@@ -1,7 +1,7 @@
 ---
 id: 01M9ZXTM6TCK38JZGXJNTQT2X0
 title: MYTODOList v0.2.0
-slug: mytodolist-v0.2.0
+slug: mytodolist
 status: published
 created_at: 2026-12-16T17:19:00Z
 published_at: 2026-12-16T17:22:15Z
