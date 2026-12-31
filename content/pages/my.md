@@ -1,12 +1,13 @@
 ---
 id: 01M9ZXTM6TCK38JZGXJNTQT2X0
 title: MYTODOList v0.2.0
-slug: mytodolist-v0.1.0
+slug: mytodolist-v0.2.0
 status: published
 created_at: 2026-12-16T17:19:00Z
 published_at: 2026-12-16T17:22:15Z
 menu_weight: 1
 ---
+
 # MYTODOList README
 
 一个用 **Qt 6 / QML** 写的 Windows 桌面待办小组件：无边框、常驻桌面（「普通 / 置顶」为 Win11 Fluent 风格，「桌面」透明模式借鉴 Apple 的排版与材质），支持 SQLite 存储、自然语言截止/提醒、日历选择、待办置顶、自动/手动排序、三视图（待办 / 今日 / 日历）、每日重复待办与每日固定日程、系统托盘、到点提醒强制置顶、桌面透明模式与窗口缩放自适应。
@@ -163,4 +164,3 @@ docs/           README 截图（含 desktop-dark.png）、v8 / v9 路线图（Ma
 - 固定日程只支持「每天」重复的固定时间段，暂不支持工作日、每周几、每月、农历等规则；固定日程不参与完成打勾。
 - 每日重复待办只在「今日」视图显示与勾选，暂不进入日历、待办列表与提醒；只保留按日期完成记录，暂不做连续天数统计。
 - 「今日」只按系统当天日期统计，不支持查看任意日期的今日列表；跨午夜后页面最迟一分钟内自动刷新。
-
